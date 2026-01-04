@@ -1,6 +1,6 @@
 # Speech-to-Text Transcription
 
-Real-time speech-to-text using SpeechRecognition and OpenAI's Whisper with GPU acceleration.
+Real-time speech-to-text using SpeechRecognition and OpenAI's Whisper with GPU acceleration (CUDA).
 
 ## Setup
 
@@ -9,6 +9,9 @@ Real-time speech-to-text using SpeechRecognition and OpenAI's Whisper with GPU a
 ```bash
 pip install -r requirements.txt
 ```
+
+If you don't have an CUDA supported Nvidia graphics card, you can skip the relevant packages. Your CPU will be used instead.
+
 
 ### 2. Configure
 
@@ -36,3 +39,4 @@ Stop with **Ctrl+C**.
 ## How It Works
 
 Listens in the background and transcribes each detected speech phrase using Whisper on GPU (falls back to CPU if needed).
+Code adapted based on [this example](https://github.com/Uberi/speech_recognition/blob/master/examples/microphone_recognition.py) from SpeechRecognition libary.
